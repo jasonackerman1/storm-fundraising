@@ -2,6 +2,10 @@
 
 _Last updated: 2026-12-07_
 
+## 2026-12-07: generic donation form live
+- New org form (no destination) saved as `pdf/Storm-12U-Summer-Tournament-Donation-Form.pdf` and set as `payment.form` in `js/config.js`; both Donation Form links in How to Pay are back (`9e5fa6f`, cache `?v=20261207a`). Confirmed live. The Branson PDF stays in `pdf/`, unused.
+- **Next:** once a tournament is picked, fill the hidden header line, `event`/`teamPayments`, and rebuild Know Before You Go.
+
 ## 2026-12-07: repo renamed to `storm-fundraising`
 - GitHub repo renamed `jasonackerman1/storm-branson` → **`jasonackerman1/storm-fundraising`** so the name stays right whatever the tournament (and next year's 13U). History, Pages, workflows and issues came along. Local remote updated.
 - **New live address: https://jasonackerman1.github.io/storm-fundraising/**
