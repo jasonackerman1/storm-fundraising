@@ -1,6 +1,13 @@
-# Storm Branson — Project Status
+# Storm Fundraising (formerly Storm Branson) — Project Status
 
-_Last updated: 2026-12-05 (end of day, checkpoint)_
+_Last updated: 2026-12-07_
+
+## 2026-12-07: repo renamed to `storm-fundraising`
+- GitHub repo renamed `jasonackerman1/storm-branson` → **`jasonackerman1/storm-fundraising`** so the name stays right whatever the tournament (and next year's 13U). History, Pages, workflows and issues came along. Local remote updated.
+- **New live address: https://jasonackerman1.github.io/storm-fundraising/**
+- **Old address still works:** a new tiny repo `jasonackerman1/storm-branson` holds only a forwarding `index.html` (+ `404.html`) that sends visitors (query string and hash kept) to the new address. Don't delete it while families may still have the old link.
+- The local folder is still `Documents/storm-branson` on purpose (Claude's project memory is tied to that path).
+- The browser storage prefix in `js/app.js` (`storm-branson:`) is unchanged; same github.io origin, so nothing saved is lost.
 
 ## Later 2026-12-05: background, stat cards, General Fund bucket
 - **Background** (final pick, 2026-12-05): a drone shot over an empty ballfield, no people (**Pexels 20698834**, free, no credit), trimmed to 20 s with a soft fade at the loop, `media/banner.mp4` + `media/banner.jpg`, linked with `?v=3` so browsers fetch the new file (bump it whenever the clip changes). Both the video and the still sit at `center 40%` (centered left-right, slightly above center top-bottom). Tried and rejected, in order: an adult batter (Mixkit 853), Ripken's YouTube video (mostly adults talking, Ripken text), ball in a glove (Mixkit 28454), aerial of a youth game in a park (Pexels 37166138). Other candidates Jason saw: Pexels 38847727 (youth game at the plate), 5182640 (gear at the backstop), 33853229 (night game, adults). Pexels links: pexels.com/download/video/ID/ redirects to the file.
@@ -33,7 +40,7 @@ After a team meeting, Branson is probably off. A Myrtle Beach tournament (likely
 - **Goal stays $1,000 per player + $50 deposit** until real costs are known.
 - **Venmo note is now "Storm 12U Summer Tournament (Player Name)"**, same memo on the check instructions. The donation form PDF says Branson, so it's hidden (`form: ''`) until the org makes a new one; the file is still in `pdf/`.
 - **The daily lodging check and weekly BoA check are paused**: their `schedule:` lines are commented out in `.github/workflows/`. The manual Run button still works.
-- Web address unchanged (`/storm-branson/`), since renaming the repo would break the link families have. The sheet is unchanged.
+- Web address unchanged at the time (`/storm-branson/`). Superseded 2026-12-07: renamed to `/storm-fundraising/` with a forwarding page at the old address. The sheet is unchanged.
 
 **When a tournament is confirmed:** fill `event` and `teamPayments` in `js/config.js`, put a route-style header back (the Branson one is the template), rebuild Know Before You Go for that place, get a new donation form, and set the goal if it changes.
 
@@ -107,7 +114,7 @@ The mom leading the trip's fundraising saw the dashboard and asked whether peopl
 - Jason asked whether the jersey shape uses too much space. The layout is the reason, not the shape: about 254px per card, 2 per row on a phone. He was offered compact rows or smaller cards and chose to **keep the big jersey cards as is**.
 
 ## Hosting + starter spreadsheets (2026-10-22)
-- **Live at https://jasonackerman1.github.io/storm-branson/**: public repo `jasonackerman1/storm-branson`, GitHub Pages from `main` (same pattern as Storm, with `.nojekyll`). There's no build step and no service worker, so a push is live as soon as Pages rebuilds.
+- **Live at https://jasonackerman1.github.io/storm-fundraising/** (old `/storm-branson/` forwards there): public repo `jasonackerman1/storm-fundraising`, GitHub Pages from `main` (same pattern as Storm, with `.nojekyll`). There's no build step and no service worker, so a push is live as soon as Pages rebuilds.
 - _(Superseded, see the one-tab section below.)_ Two starter files in `template/`. **`Storm-Branson-Tracker-with-sample-data.xlsx`** (recommended) has the real roster and settings, plus the sample payments and sponsors, each with Notes starting "SAMPLE - delete this row". **`Storm-Branson-Tracker-blank.xlsx`** has no money rows.
 - Jason asked for duplicate sample and blank tabs. That would break the tab-name lookup, so the workflow is instead: upload the sample file, connect, check, then delete the SAMPLE rows (the roster rows stay).
 - While the live sheet still has any SAMPLE rows, the dashboard shows a yellow banner ("The sheet still has N SAMPLE rows · delete them before sharing").
