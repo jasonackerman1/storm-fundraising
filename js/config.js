@@ -21,9 +21,9 @@ window.BRANSON_CONFIG = {
   // How to pay, from the team's donation form (pdf/). Shown in the How to Pay
   // section and on each player's card. The Venmo note is filled in for people
   // as "Storm 12U Summer Tournament (Player Name)".
-  // form: '' hides the donation form links. The current PDF
-  // (pdf/Storm-12U-Branson-Donation-Form.pdf) says Branson, so it's off until
-  // the org makes a new one.
+  // form: '' hides the donation form links. The generic summer tournament
+  // form replaced the Branson one (pdf/Storm-12U-Branson-Donation-Form.pdf,
+  // kept) on 2026-12-07.
   payment: {
     venmo: 'WallkillTravelOrganization',
     payableTo: 'Wallkill Travel Organization',
@@ -31,7 +31,7 @@ window.BRANSON_CONFIG = {
     memo: 'Storm 12U Summer Tournament',
     email: 'WallkillTravelTeams@gmail.com',
     phone: '845-843-8548',
-    form: ''
+    form: 'pdf/Storm-12U-Summer-Tournament-Donation-Form.pdf'
   },
 
   // No tournament picked yet (Branson is off; Myrtle Beach is possible but not
