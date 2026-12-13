@@ -1,0 +1,42 @@
+name: Check Ripken Experience pages
+
+# Every day, refresh the Ripken section of the dashboard: tools/check_ripken.py
+# reads the price, deposit and roster minimum from ripkenbaseball.com,
+# every 12U week on the schedule with its live hotel list from EventConnect,
+# and compares each Ripken
+# page's wording with yesterday's copy in data/ripken/. The numbers update on
+# the dashboard by themselves; any change at all also opens an issue (GitHub
+# emails you) so a person can check the hand-written parts.
+on:
+  schedule:
+    - cron: '17 12 * * *'   # every day, about 7am Eastern
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read Ripken's pages and the hotel block
+        run: python3 tools/check_ripken.py
+      - name: Save the new numbers and copies
+        run: |
+          if [ -n "$(git status --porcelain -- data/ripken data/ripken.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+            git add data/ripken data/ripken.json
+            git commit -m "Ripken daily check"
+            for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+          fi
+      - name: Email an alert
+        if: hashFiles('ripken_alert.txt') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --title "Ripken Experience info changed" --body-file ripken_alert.txt

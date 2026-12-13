@@ -698,3 +698,62 @@ body { position: relative; }
 .pay-cta { margin-top: 4px; }
 .banner { padding-bottom: 8px; }
 .roster-head { margin-top: 16px; }
+
+/* ---- The Trip: Ripken Experience (2026-12-12). Reuses the prep/road styles. ---- */
+.trip-facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 4px 0 6px; }
+.trip-fact { background: var(--bg-2); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; }
+.trip-fact-label { display: block; font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--text-dim); }
+.trip-fact strong { display: block; font-family: var(--jersey-font); font-weight: 400; font-size: 30px; line-height: 1.1; color: var(--accent); margin: 6px 0 4px; }
+.trip-fact span:last-child { font-size: 13px; color: var(--text-dim); }
+.trip-small { font-size: 12px; color: var(--text-dim); margin: 8px 0 0; }
+@media (max-width: 900px) { .trip-facts { grid-template-columns: 1fr 1fr; } }
+
+/* Ripken section, compact (2026-12-13): the details fold into tap-to-open rows. */
+.trip-accs { display: grid; gap: 8px; margin-top: 14px; }
+.trip-acc { background: var(--bg-2); border: 1px solid var(--line); border-radius: 14px; }
+.trip-acc summary { list-style: none; cursor: pointer; display: flex; align-items: baseline; gap: 6px 14px; flex-wrap: wrap; padding: 13px 44px 13px 16px; position: relative; }
+.trip-acc summary::-webkit-details-marker { display: none; }
+.trip-acc summary::after { content: '+'; position: absolute; right: 16px; top: 9px; font-size: 22px; color: var(--accent); }
+.trip-acc[open] summary::after { content: '−'; }
+.trip-acc-title { font-weight: 800; font-size: 15px; color: var(--text); }
+.trip-acc-hint { font-size: 13px; color: var(--text-dim); }
+.trip-acc[open] .trip-acc-hint { display: none; }
+.trip-acc-body { padding: 0 16px 14px; }
+.trip-acc-body > p { font-size: 14px; line-height: 1.5; color: var(--text-dim); margin: 0 0 8px; }
+.trip-acc-body ul { margin: 0; padding-left: 18px; }
+.trip-acc-body li { font-size: 14px; line-height: 1.45; color: var(--text-dim); margin: 4px 0; }
+.trip-acc-body li strong { color: var(--text); }
+.trip-acc-body a { color: var(--accent); }
+.trip-acc-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 24px; }
+.trip-acc-cols h4 { margin: 0 0 4px; font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+@media (max-width: 640px) { .trip-acc-cols { grid-template-columns: 1fr; } .trip-acc-cols > div + div { margin-top: 8px; } }
+
+/* Week chips (2026-12-13): one compact row; tap a week to see its details. */
+.trip-title-hint { text-transform: none; letter-spacing: 0; font-weight: 600; color: var(--text-dim); }
+.trip-chips { display: grid; grid-template-columns: repeat(9, 1fr); gap: 6px; }
+.trip-chip { font: inherit; cursor: pointer; background: var(--bg-2); border: 1px solid var(--line); border-radius: 10px; padding: 7px 4px; display: flex; flex-direction: column; align-items: center; gap: 1px; color: var(--text-dim); }
+.trip-chip-dates { font-family: var(--jersey-font); font-size: 15px; color: var(--text); text-transform: uppercase; white-space: nowrap; }
+.trip-chip-price { font-size: 12px; }
+.trip-chip.low .trip-chip-price::before { content: '★ '; color: var(--accent); }
+.trip-chip.on { border-color: var(--accent); background: rgba(248,176,0,.12); }
+.trip-chip.on .trip-chip-dates { color: var(--accent); }
+.trip-chip.past { opacity: .4; }
+.trip-week-detail { display: flex; align-items: center; gap: 8px 14px; flex-wrap: wrap; justify-content: space-between; margin-top: 8px; background: var(--bg-2); border: 1px solid var(--line); border-radius: 12px; padding: 9px 12px; font-size: 13px; color: var(--text-dim); }
+.trip-week-detail strong { color: var(--text); }
+.trip-week-links { display: flex; gap: 8px; }
+.trip-week-links a { text-align: center; font-size: 13px; font-weight: 800; text-decoration: none; padding: 5px 14px; border-radius: 999px; border: 1.5px solid var(--accent); color: var(--accent); }
+.trip-week-links a:first-child { background: var(--accent); color: #000; }
+@media (max-width: 900px) { .trip-chips { grid-template-columns: repeat(5, 1fr); } }
+@media (max-width: 560px) { .trip-chips { grid-template-columns: repeat(3, 1fr); } }
+
+/* Tournament Options (2026-12-13): each option is a collapsible block, open by default. */
+.option { background: var(--bg-2); border: 1px solid var(--line); border-radius: 16px; padding: 0 16px 14px; margin-top: 12px; }
+.option > summary { list-style: none; cursor: pointer; display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 14px; padding: 14px 32px 10px 0; position: relative; }
+.option > summary::-webkit-details-marker { display: none; }
+.option > summary::after { content: '−'; position: absolute; right: 0; top: 10px; font-size: 26px; color: var(--accent); }
+.option:not([open]) > summary { padding-bottom: 0; }
+.option:not([open]) > summary::after { content: '+'; }
+.option:not([open]) { padding-bottom: 14px; }
+.option-head h3 { margin: 0; font-family: var(--jersey-font); font-weight: 400; font-size: 22px; text-transform: uppercase; color: var(--text); }
+.option-sub { font-size: 13px; color: var(--text-dim); }
+.option .trip-fact, .option .trip-chip, .option .trip-week-detail, .option .trip-acc { background: var(--bg-3); }

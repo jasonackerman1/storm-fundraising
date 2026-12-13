@@ -1,0 +1,1068 @@
+{
+  "facts": {
+    "deposit": 1000,
+    "price12U": 600,
+    "price12UExpires": "1/31",
+    "price13U": 625,
+    "price13UExpires": "1/31",
+    "rosterMinimum": 13,
+    "price12UExpiresISO": "2027-01-31"
+  },
+  "lastChecked": "2026-12-13",
+  "lastChanged": "2026-12-13",
+  "weeks": [
+    {
+      "name": "Summer Slam",
+      "dates": "June 13 - 18, 2027",
+      "start": "2027-06-13",
+      "end": "2027-06-18",
+      "ages": "11U, 12U, 13U, 14U",
+      "registerUrl": "https://ripkenmyrtlebeach.leagueapps.com/app/tournaments/5026179",
+      "hotelEventId": 46981,
+      "hotels": {
+        "nights": 5,
+        "count": 13,
+        "soldOut": 1,
+        "cheapest": 1275,
+        "median": 1982,
+        "firstCutoff": "2027-04-14",
+        "lastCutoff": "2027-05-23",
+        "hotels": [
+          {
+            "name": "Four Points by Sheraton Myrtle Beach",
+            "cutoff": "2027-05-14",
+            "soldOut": false,
+            "miles": "3.8 mi",
+            "from": 1275,
+            "fromRoom": "Traditional Room, 2 Queen Beds"
+          },
+          {
+            "name": "Grande Cayman Resort",
+            "cutoff": "2027-04-14",
+            "soldOut": false,
+            "miles": "6.7 mi",
+            "from": 1458,
+            "fromRoom": "South Side Ocean View Room: 2 Queen beds, mini fridge, microwave, coffee maker"
+          },
+          {
+            "name": "SpringHill Suites by Marriott Myrtle Beach Oceanfront",
+            "cutoff": "2027-05-14",
+            "soldOut": false,
+            "miles": "2.6 mi",
+            "from": 1505,
+            "fromRoom": "Standard Room, 2 Queen Beds, Oceanfront"
+          },
+          {
+            "name": "Courtyard by Marriott Myrtle Beach Oceanfront",
+            "cutoff": "2027-05-14",
+            "soldOut": false,
+            "miles": "2.6 mi",
+            "from": 1596,
+            "fromRoom": "2 Queen Beds Oceanfront"
+          },
+          {
+            "name": "Ocean Reef Resort",
+            "cutoff": "2027-04-14",
+            "soldOut": false,
+            "miles": "6.8 mi",
+            "from": 1641,
+            "fromRoom": "Oceanfront Deluxe 2 Queen-(Remodeled)"
+          },
+          {
+            "name": "DoubleTree Resort by Hilton Myrtle Beach",
+            "cutoff": "2027-05-14",
+            "soldOut": false,
+            "miles": "6.5 mi",
+            "from": 1753,
+            "fromRoom": "2 Queen Oceanview"
+          },
+          {
+            "name": "Grand Palms Resort",
+            "cutoff": "2027-05-23",
+            "soldOut": false,
+            "miles": "11 mi",
+            "from": 1756,
+            "fromRoom": "Studio"
+          },
+          {
+            "name": "Caribbean Resort & Villas",
+            "cutoff": "2027-04-14",
+            "soldOut": false,
+            "miles": "3.1 mi",
+            "from": 1854,
+            "fromRoom": "Oceanfront Deluxe 1 Bedroom Double Suite-Remodeled (Housekeeping fees charged per day - $24.95 + tax)"
+          },
+          {
+            "name": "Residence Inn by Marriott Myrtle Beach Oceanfront",
+            "cutoff": "2027-05-23",
+            "soldOut": false,
+            "miles": "5.8 mi",
+            "from": 1976,
+            "fromRoom": "Studio, 2 Queen Beds, Balcony, Oceanfront"
+          },
+          {
+            "name": "The Breakers Resort",
+            "cutoff": "2027-04-14",
+            "soldOut": false,
+            "miles": "2.6 mi",
+            "from": 1989,
+            "fromRoom": "Paradise Oceanfront Deluxe 1-Bedroom Suite, 2 Queen Beds + Sofa Bed + Murphy Bed, Kitchen"
+          },
+          {
+            "name": "voco THE Shelby Myrtle Beach an IHG Hotel",
+            "cutoff": "2027-04-29",
+            "soldOut": false,
+            "miles": "2.8 mi",
+            "from": 1998,
+            "fromRoom": "Standard Queen/Queen Guestrooms"
+          },
+          {
+            "name": "North Beach Resort & Villas",
+            "cutoff": "2027-04-14",
+            "soldOut": false,
+            "miles": "12 mi",
+            "from": 2567,
+            "fromRoom": "Luxury Condo, 1 Bedroom, Oceanfront"
+          },
+          {
+            "name": "Homewood Suites by Hilton Myrtle Beach Oceanfront",
+            "cutoff": "2027-05-23",
+            "soldOut": true,
+            "miles": "3 mi",
+            "from": null,
+            "fromRoom": null
+          }
+        ],
+        "bookingUrl": "https://app.eventconnect.io/events/46981/hotels"
+      }
+    },
+    {
+      "name": "Beach Blast",
+      "dates": "June 20 - 25, 2027",
+      "start": "2027-06-20",
+      "end": "2027-06-25",
+      "ages": "11U, 12U, 13U, 14U",
+      "registerUrl": "https://ripkenmyrtlebeach.leagueapps.com/app/tournaments/5026208",
+      "hotelEventId": 46982,
+      "hotels": {
+        "nights": 5,
+        "count": 13,
+        "soldOut": 1,
+        "cheapest": 1185,
+        "median": 2076,
+        "firstCutoff": "2027-04-21",
+        "lastCutoff": "2027-05-30",
+        "hotels": [
+          {
+            "name": "Four Points by Sheraton Myrtle Beach",
+            "cutoff": "2027-05-21",
+            "soldOut": false,
+            "miles": "3.8 mi",
+            "from": 1185,
+            "fromRoom": "Traditional Room, 2 Queen Beds"
+          },
+          {
+            "name": "Grande Cayman Resort",
+            "cutoff": "2027-04-21",
+            "soldOut": false,
+            "miles": "6.7 mi",
+            "from": 1347,
+            "fromRoom": "South Side Ocean View Room: 2 Queen beds, mini fridge, microwave, coffee maker"
+          },
+          {
+            "name": "Courtyard by Marriott Myrtle Beach Oceanfront",
+            "cutoff": "2027-04-21",
+            "soldOut": false,
+            "miles": "2.6 mi",
+            "from": 1455,
+            "fromRoom": "2 Queen Beds Oceanfront"
+          },
+          {
+            "name": "Ocean Reef Resort",
+            "cutoff": "2027-04-21",
+            "soldOut": false,
+            "miles": "6.8 mi",
+            "from": 1651,
+            "fromRoom": "Oceanfront Deluxe 2 Queen-(Remodeled)"
+          },
+          {
+            "name": "Homewood Suites by Hilton Myrtle Beach Oceanfront",
+            "cutoff": "2027-05-30",
+            "soldOut": false,
+            "miles": "3 mi",
+            "from": 1667,
+            "fromRoom": "Room, 2 Queen Beds, Non Smoking, Oceanfront"
+          },
+          {
+            "name": "Caribbean Resort & Villas",
+            "cutoff": "2027-04-21",
+            "soldOut": false,
+            "miles": "3.1 mi",
+            "from": 1698,
+            "fromRoom": "Oceanfront Deluxe 1 Bedroom Double Suite-Remodeled (Housekeeping fees charged per day - $24.95 + tax)"
+          },
+          {
+            "name": "voco THE Shelby Myrtle Beach an IHG Hotel",
+            "cutoff": "2027-05-30",
+            "soldOut": false,
+            "miles": "2.8 mi",
+            "from": 1752,
+            "fromRoom": "Standard Room, 2 Queen Beds, Oceanfront"
+          },
+          {
+            "name": "DoubleTree Resort by Hilton Myrtle Beach",
+            "cutoff": "2027-05-21",
+            "soldOut": false,
+            "miles": "6.5 mi",
+            "from": 1753,
+            "fromRoom": "2 Queen Oceanview"
+          },
+          {
+            "name": "Grand Palms Resort",
+            "cutoff": "2027-05-30",
+            "soldOut": false,
+            "miles": "11 mi",
+            "from": 1756,
+            "fromRoom": "Studio"
+          },
+          {
+            "name": "Residence Inn by Marriott Myrtle Beach Oceanfront",
+            "cutoff": "2027-05-30",
+            "soldOut": false,
+            "miles": "5.8 mi",
+            "from": 1976,
+            "fromRoom": "Studio, 2 Queen Beds, Balcony, Oceanfront"
+          },
+          {
+            "name": "The Breakers Resort",
+            "cutoff": "2027-04-21",
+            "soldOut": false,
+            "miles": "2.6 mi",
+            "from": 2132,
+            "fromRoom": "Paradise Oceanfront Deluxe 1-Bedroom Suite, 2 Queen Beds + Sofa Bed + Murphy Bed, Kitchen"
+          },
+          {
+            "name": "North Beach Resort & Villas",
+            "cutoff": "2027-04-21",
+            "soldOut": false,
+            "miles": "12 mi",
+            "from": 3213,
+            "fromRoom": "Luxury Condo, 1 Bedroom, Oceanfront"
+          },
+          {
+            "name": "SpringHill Suites by Marriott Myrtle Beach Oceanfront",
+            "cutoff": "2027-05-21",
+            "soldOut": true,
+            "miles": "2.6 mi",
+            "from": null,
+            "fromRoom": null
+          }
+        ],
+        "bookingUrl": "https://app.eventconnect.io/events/46982/hotels"
+      }
+    },
+    {
+      "name": "Tidal Wave",
+      "dates": "June 27 - July 2, 2027",
+      "start": "2027-06-27",
+      "end": "2027-07-02",
+      "ages": "11U, 12U, 13U, 14U",
+      "registerUrl": "https://ripkenmyrtlebeach.leagueapps.com/app/tournaments/5026233",
+      "hotelEventId": 46983,
+      "hotels": {
+        "nights": 5,
+        "count": 12,
+        "soldOut": 1,
+        "cheapest": 1275,
+        "median": 2084,
+        "firstCutoff": "2027-04-28",
+        "lastCutoff": "2027-06-06",
+        "hotels": [
+          {
+            "name": "Four Points by Sheraton Myrtle Beach",
+            "cutoff": "2027-05-28",
+            "soldOut": false,
+            "miles": "3.8 mi",
+            "from": 1275,
+            "fromRoom": "Traditional Room, 2 Queen Beds"
+          },
+          {
+            "name": "Ocean Reef Resort",
+            "cutoff": "2027-04-28",
+            "soldOut": false,
+            "miles": "6.8 mi",
+            "from": 1791,
+            "fromRoom": "Oceanfront Deluxe Queen Efficiency"
+          },
+          {
+            "name": "Homewood Suites by Hilton Myrtle Beach Oceanfront",
+            "cutoff": "2027-06-06",
+            "soldOut": false,
+            "miles": "3 mi",
+            "from": 1825,
+            "fromRoom": "Room, 2 Queen Beds, Non Smoking, Oceanfront"
+          },
+          {
+            "name": "voco THE Shelby Myrtle Beach an IHG Hotel",
+            "cutoff": "2027-05-28",
+            "soldOut": false,
+            "miles": "2.8 mi",
+            "from": 1856,
+            "fromRoom": "Standard Room, 2 Queen Beds, Oceanfront"
+          },
+          {
+            "name": "Grande Cayman Resort",
+            "cutoff": "2027-04-28",
+            "soldOut": false,
+            "miles": "6.7 mi",
+            "from": 1880,
+            "fromRoom": "South Side Ocean View Room: 2 Queen beds, mini fridge, microwave, coffee maker"
+          },
+          {
+            "name": "SpringHill Suites by Marriott Myrtle Beach Oceanfront",
+            "cutoff": "2027-05-28",
+            "soldOut": false,
+            "miles": "2.6 mi",
+            "from": 1920,
+            "fromRoom": "2 Queen Bed Studio Oceanfront Suite"
+          },
+          {
+            "name": "Caribbean Resort & Villas",
+            "cutoff": "2027-04-28",
+            "soldOut": false,
+            "miles": "3.1 mi",
+            "from": 1946,
+            "fromRoom": "Oceanfront Deluxe 1 Bedroom Double Suite-Remodeled (Housekeeping fees charged per day - $24.95 + tax)"
+          },
+          {
+            "name": "Courtyard by Marriott Myrtle Beach Oceanfront",
+            "cutoff": "2027-05-13",
+            "soldOut": false,
+            "miles": "2.6 mi",
+            "from": 1963,
+            "fromRoom": "2 Queen Beds Oceanfront"
+          },
+          {
+            "name": "Residence Inn by Marriott Myrtle Beach Oceanfront",
+            "cutoff": "2027-06-06",
+            "soldOut": false,
+            "miles": "5.8 mi",
+            "from": 1976,
+            "fromRoom": "Studio, 2 Queen Beds, Balcony, Oceanfront"
+          },
+          {
+            "name": "The Breakers Resort",
+            "cutoff": "2027-04-28",
+            "soldOut": false,
+            "miles": "2.6 mi",
+            "from": 2333,
+            "fromRoom": "Paradise Oceanfront Deluxe 1-Bedroom Suite, 2 Queen Beds + Sofa Bed + Murphy Bed, Kitchen"
+          },
+          {
+            "name": "North Beach Resort & Villas",
+            "cutoff": "2027-04-28",
+            "soldOut": false,
+            "miles": "12 mi",
+            "from": 4320,
+            "fromRoom": "Luxury Condo, 1 Bedroom, Oceanfront"
+          },
+          {
+            "name": "DoubleTree Resort by Hilton Myrtle Beach",
+            "cutoff": "2027-05-28",
+            "soldOut": true,
+            "miles": "6.5 mi",
+            "from": null,
+            "fromRoom": null
+          }
+        ],
+        "bookingUrl": "https://app.eventconnect.io/events/46983/hotels"
+      }
+    },
+    {
+      "name": "Surf's Up",
+      "dates": "July 4 - 9, 2027",
+      "start": "2027-07-04",
+      "end": "2027-07-09",
+      "ages": "10U, 11U, 12U, 13U, 14U",
+      "registerUrl": "https://ripkenmyrtlebeach.leagueapps.com/app/tournaments/5026259",
+      "hotelEventId": 46985,
+      "hotels": {
+        "nights": 5,
+        "count": 9,
+        "soldOut": 0,
+        "cheapest": 1426,
+        "median": 2259,
+        "firstCutoff": "2027-05-05",
+        "lastCutoff": "2027-06-13",
+        "hotels": [
+          {
+            "name": "Grande Cayman Resort",
+            "cutoff": "2027-05-05",
+            "soldOut": false,
+            "miles": "6.7 mi",
+            "from": 1426,
+            "fromRoom": "South Side Ocean View Room: 2 Queen beds, mini fridge, microwave, coffee maker"
+          },
+          {
+            "name": "Caribbean Resort & Villas",
+            "cutoff": "2027-05-05",
+            "soldOut": false,
+            "miles": "3.1 mi",
+            "from": 1691,
+            "fromRoom": "Oceanfront Deluxe 1 Bedroom Double Suite-Remodeled (Housekeeping fees charged per day - $24.95 + tax)"
+          },
+          {
+            "name": "voco THE Shelby Myrtle Beach an IHG Hotel",
+            "cutoff": "2027-06-04",
+            "soldOut": false,
+            "miles": "2.8 mi",
+            "from": 1847,
+            "fromRoom": "Standard Room, 2 Queen Beds, Oceanfront"
+          },
+          {
+            "name": "Homewood Suites by Hilton Myrtle Beach Oceanfront",
+            "cutoff": "2027-06-13",
+            "soldOut": false,
+            "miles": "3 mi",
+            "from": 2108,
+            "fromRoom": "Room, 2 Queen Beds, Non Smoking, Oceanfront"
+          },
+          {
+            "name": "Ocean Reef Resort",
+            "cutoff": "2027-05-05",
+            "soldOut": false,
+            "miles": "6.8 mi",
+            "from": 2147,
+            "fromRoom": "Oceanfront Deluxe Queen Efficiency-(Remodeled)"
+          },
+          {
+            "name": "Courtyard by Marriott Myrtle Beach Oceanfront",
+            "cutoff": "2027-05-05",
+            "soldOut": false,
+            "miles": "2.6 mi",
+            "from": 2246,
+            "fromRoom": "2 Queen Beds Oceanfront"
+          },
+          {
+            "name": "SpringHill Suites by Marriott Myrtle Beach Oceanfront",
+            "cutoff": "2027-06-04",
+            "soldOut": false,
+            "miles": "2.6 mi",
+            "from": 2259,
+            "fromRoom": "2 Queen Bed Studio Oceanfront Suite"
+          },
+          {
+            "name": "The Breakers Resort",
+            "cutoff": "2027-05-05",
+            "soldOut": false,
+            "miles": "2.6 mi",
+            "from": 2285,
+            "fromRoom": "Paradise Oceanfront Deluxe 1-Bedroom Suite, 2 Queen Beds + Sofa Bed + Murphy Bed, Kitchen"
+          },
+          {
+            "name": "North Beach Resort & Villas",
+            "cutoff": "2027-05-05",
+            "soldOut": false,
+            "miles": "12 mi",
+            "from": 4027,
+            "fromRoom": "Luxury Condo, 2 Bedrooms, 1 King Bed + 2 Queen Beds + Sofa Bed, Full Kitchen, Oceanfront"
+          }
+        ],
+        "bookingUrl": "https://app.eventconnect.io/events/46985/hotels"
+      }
+    },
+    {
+      "name": "Big Kahuna",
+      "dates": "July 11 - 16, 2027",
+      "start": "2027-07-11",
+      "end": "2027-07-16",
+      "ages": "12U, 13U",
+      "registerUrl": "https://ripkenmyrtlebeach.leagueapps.com/app/tournaments/5026270",
+      "hotelEventId": 46986,
+      "hotels": {
+        "nights": 5,
+        "count": 12,
+        "soldOut": 0,
+        "cheapest": 1304,
+        "median": 2145,
+        "firstCutoff": "2027-05-12",
+        "lastCutoff": "2027-06-21",
+        "hotels": [
+          {
+            "name": "Four Points by Sheraton Myrtle Beach",
+            "cutoff": "2027-06-11",
+            "soldOut": false,
+            "miles": "3.8 mi",
+            "from": 1304,
+            "fromRoom": "Traditional Room, 2 Queen Beds"
+          },
+          {
+            "name": "voco THE Shelby Myrtle Beach an IHG Hotel",
+            "cutoff": "2027-06-20",
+            "soldOut": false,
+            "miles": "2.8 mi",
+            "from": 1684,
+            "fromRoom": "Standard Room, 2 Queen Beds, Oceanfront"
+          },
+          {
+            "name": "Grande Cayman Resort",
+            "cutoff": "2027-05-12",
+            "soldOut": false,
+            "miles": "6.7 mi",
+            "from": 1728,
+            "fromRoom": "South Side Ocean View Room: 2 Queen beds, mini fridge, microwave, coffee maker"
+          },
+          {
+            "name": "Grand Palms Resort",
+            "cutoff": "2027-06-20",
+            "soldOut": false,
+            "miles": "11 mi",
+            "from": 1756,
+            "fromRoom": "Studio"
+          },
+          {
+            "name": "Ocean Reef Resort",
+            "cutoff": "2027-05-12",
+            "soldOut": false,
+            "miles": "6.8 mi",
+            "from": 1814,
+            "fromRoom": "Oceanfront Deluxe Queen Efficiency-(Remodeled)"
+          },
+          {
+            "name": "Caribbean Resort & Villas",
+            "cutoff": "2027-05-12",
+            "soldOut": false,
+            "miles": "3.1 mi",
+            "from": 1954,
+            "fromRoom": "Oceanfront Deluxe 1 Bedroom Double Suite-Remodeled (Housekeeping fees charged per day - $24.95 + tax)"
+          },
+          {
+            "name": "Residence Inn by Marriott Myrtle Beach Oceanfront",
+            "cutoff": "2027-06-21",
+            "soldOut": false,
+            "miles": "5.8 mi",
+            "from": 1976,
+            "fromRoom": "Studio, 2 Queen Beds, Balcony, Oceanfront"
+          },
+          {
+            "name": "Homewood Suites by Hilton Myrtle Beach Oceanfront",
+            "cutoff": "2027-06-20",
+            "soldOut": false,
+            "miles": "3 mi",
+            "from": 2108,
+            "fromRoom": "Room, 2 Queen Beds, Non Smoking, Oceanfront"
+          },
+          {
+            "name": "The Breakers Resort",
+            "cutoff": "2027-05-12",
+            "soldOut": false,
+            "miles": "2.6 mi",
+            "from": 2142,
+            "fromRoom": "Paradise Oceanfront Deluxe 1-Bedroom Suite, 2 Queen Beds + Sofa Bed + Murphy Bed, Kitchen"
+          },
+          {
+            "name": "Courtyard by Marriott Myrtle Beach Oceanfront",
+            "cutoff": "2027-05-12",
+            "soldOut": false,
+            "miles": "2.6 mi",
+            "from": 2189,
+            "fromRoom": "2 Queen Beds Oceanfront"
+          },
+          {
+            "name": "SpringHill Suites by Marriott Myrtle Beach Oceanfront",
+            "cutoff": "2027-06-11",
+            "soldOut": false,
+            "miles": "2.6 mi",
+            "from": 2202,
+            "fromRoom": "2 Queen Bed Studio Oceanfront Suite"
+          },
+          {
+            "name": "North Beach Resort & Villas",
+            "cutoff": "2027-05-12",
+            "soldOut": false,
+            "miles": "12 mi",
+            "from": 3895,
+            "fromRoom": "Luxury Condo, 1 Bedroom, Oceanfront"
+          }
+        ],
+        "bookingUrl": "https://app.eventconnect.io/events/46986/hotels"
+      }
+    },
+    {
+      "name": "Ocean Breeze",
+      "dates": "July 18 - 23, 2027",
+      "start": "2027-07-18",
+      "end": "2027-07-23",
+      "ages": "12U, 13U, 14U",
+      "registerUrl": "https://ripkenmyrtlebeach.leagueapps.com/app/tournaments/5026276",
+      "hotelEventId": 46987,
+      "hotels": {
+        "nights": 5,
+        "count": 12,
+        "soldOut": 0,
+        "cheapest": 1304,
+        "median": 2180,
+        "firstCutoff": "2027-05-19",
+        "lastCutoff": "2027-06-27",
+        "hotels": [
+          {
+            "name": "Four Points by Sheraton Myrtle Beach",
+            "cutoff": "2027-06-18",
+            "soldOut": false,
+            "miles": "3.8 mi",
+            "from": 1304,
+            "fromRoom": "Traditional Room, 2 Queen Beds"
+          },
+          {
+            "name": "Grand Palms Resort",
+            "cutoff": "2027-06-27",
+            "soldOut": false,
+            "miles": "11 mi",
+            "from": 1756,
+            "fromRoom": "Studio"
+          },
+          {
+            "name": "Grande Cayman Resort",
+            "cutoff": "2027-05-19",
+            "soldOut": false,
+            "miles": "6.7 mi",
+            "from": 1910,
+            "fromRoom": "South Side Ocean View Room: 2 Queen beds, mini fridge, microwave, coffee maker"
+          },
+          {
+            "name": "voco THE Shelby Myrtle Beach an IHG Hotel",
+            "cutoff": "2027-06-03",
+            "soldOut": false,
+            "miles": "2.8 mi",
+            "from": 1932,
+            "fromRoom": "Standard Room, 2 Queen Beds, Partial Sea View"
+          },
+          {
+            "name": "Residence Inn by Marriott Myrtle Beach Oceanfront",
+            "cutoff": "2027-06-27",
+            "soldOut": false,
+            "miles": "5.8 mi",
+            "from": 1976,
+            "fromRoom": "Studio, 2 Queen Beds, Balcony, Oceanfront"
+          },
+          {
+            "name": "Ocean Reef Resort",
+            "cutoff": "2027-05-19",
+            "soldOut": false,
+            "miles": "6.8 mi",
+            "from": 2042,
+            "fromRoom": "Oceanfront Deluxe Queen Efficiency-(Remodeled)"
+          },
+          {
+            "name": "Homewood Suites by Hilton Myrtle Beach Oceanfront",
+            "cutoff": "2027-06-27",
+            "soldOut": false,
+            "miles": "3 mi",
+            "from": 2108,
+            "fromRoom": "Room, 2 Queen Beds, Non Smoking, Oceanfront"
+          },
+          {
+            "name": "SpringHill Suites by Marriott Myrtle Beach Oceanfront",
+            "cutoff": "2027-06-18",
+            "soldOut": false,
+            "miles": "2.6 mi",
+            "from": 2179,
+            "fromRoom": "2 Queen Bed Studio Oceanfront Suite"
+          },
+          {
+            "name": "The Breakers Resort",
+            "cutoff": "2027-05-19",
+            "soldOut": false,
+            "miles": "2.6 mi",
+            "from": 2180,
+            "fromRoom": "Paradise Oceanfront Deluxe 1-Bedroom Suite, 2 Queen Beds + Sofa Bed + Murphy Bed, Kitchen"
+          },
+          {
+            "name": "Courtyard by Marriott Myrtle Beach Oceanfront",
+            "cutoff": "2027-06-03",
+            "soldOut": false,
+            "miles": "2.6 mi",
+            "from": 2189,
+            "fromRoom": "2 Queen Beds Oceanfront"
+          },
+          {
+            "name": "Caribbean Resort & Villas",
+            "cutoff": "2027-05-19",
+            "soldOut": false,
+            "miles": "3.1 mi",
+            "from": 2437,
+            "fromRoom": "Oceanfront Deluxe 1 Bedroom Double Suite-Remodeled (Housekeeping fees charged per day - $24.95 + tax)"
+          },
+          {
+            "name": "North Beach Resort & Villas",
+            "cutoff": "2027-05-19",
+            "soldOut": false,
+            "miles": "12 mi",
+            "from": 4015,
+            "fromRoom": "Luxury Condo, 1 Bedroom, Oceanfront"
+          }
+        ],
+        "bookingUrl": "https://app.eventconnect.io/events/46987/hotels"
+      }
+    },
+    {
+      "name": "Wave Rider",
+      "dates": "July 25 - 30, 2027",
+      "start": "2027-07-25",
+      "end": "2027-07-30",
+      "ages": "11U, 12U, 13U, 15-16U",
+      "registerUrl": "https://ripkenmyrtlebeach.leagueapps.com/app/tournaments/5026285",
+      "hotelEventId": 46988,
+      "hotels": {
+        "nights": 5,
+        "count": 12,
+        "soldOut": 0,
+        "cheapest": 1304,
+        "median": 2140,
+        "firstCutoff": "2027-05-26",
+        "lastCutoff": "2027-07-04",
+        "hotels": [
+          {
+            "name": "Four Points by Sheraton Myrtle Beach",
+            "cutoff": "2027-06-25",
+            "soldOut": false,
+            "miles": "3.8 mi",
+            "from": 1304,
+            "fromRoom": "Traditional Room, 2 Queen Beds"
+          },
+          {
+            "name": "voco THE Shelby Myrtle Beach an IHG Hotel",
+            "cutoff": "2027-07-04",
+            "soldOut": false,
+            "miles": "2.8 mi",
+            "from": 1564,
+            "fromRoom": "Standard Queen/Queen Guestrooms"
+          },
+          {
+            "name": "Caribbean Resort & Villas",
+            "cutoff": "2027-05-26",
+            "soldOut": false,
+            "miles": "3.1 mi",
+            "from": 1675,
+            "fromRoom": "Oceanfront Deluxe 1 Bedroom Double Suite-Remodeled (Housekeeping fees charged per day - $24.95 + tax)"
+          },
+          {
+            "name": "Grand Palms Resort",
+            "cutoff": "2027-07-04",
+            "soldOut": false,
+            "miles": "11 mi",
+            "from": 1756,
+            "fromRoom": "Studio"
+          },
+          {
+            "name": "Grande Cayman Resort",
+            "cutoff": "2027-05-26",
+            "soldOut": false,
+            "miles": "6.7 mi",
+            "from": 1877,
+            "fromRoom": "South Side Ocean View Room: 2 Queen beds, mini fridge, microwave, coffee maker"
+          },
+          {
+            "name": "Residence Inn by Marriott Myrtle Beach Oceanfront",
+            "cutoff": "2027-07-04",
+            "soldOut": false,
+            "miles": "5.8 mi",
+            "from": 1976,
+            "fromRoom": "Studio, 2 Queen Beds, Balcony, Oceanfront"
+          },
+          {
+            "name": "Ocean Reef Resort",
+            "cutoff": "2027-05-26",
+            "soldOut": false,
+            "miles": "6.8 mi",
+            "from": 2006,
+            "fromRoom": "Oceanfront Deluxe Queen Efficiency-(Remodeled)"
+          },
+          {
+            "name": "Homewood Suites by Hilton Myrtle Beach Oceanfront",
+            "cutoff": "2027-07-04",
+            "soldOut": false,
+            "miles": "3 mi",
+            "from": 2108,
+            "fromRoom": "Room, 2 Queen Beds, Non Smoking, Oceanfront"
+          },
+          {
+            "name": "The Breakers Resort",
+            "cutoff": "2027-05-26",
+            "soldOut": false,
+            "miles": "2.6 mi",
+            "from": 2130,
+            "fromRoom": "Paradise Studio, 2 Queen Beds + Sofa Bed, Ocean View"
+          },
+          {
+            "name": "Courtyard by Marriott Myrtle Beach Oceanfront",
+            "cutoff": "2027-06-10",
+            "soldOut": false,
+            "miles": "2.6 mi",
+            "from": 2189,
+            "fromRoom": "2 Queen Beds Oceanfront"
+          },
+          {
+            "name": "SpringHill Suites by Marriott Myrtle Beach Oceanfront",
+            "cutoff": "2027-06-25",
+            "soldOut": false,
+            "miles": "2.6 mi",
+            "from": 2202,
+            "fromRoom": "2 Queen Bed Studio Oceanfront Suite"
+          },
+          {
+            "name": "North Beach Resort & Villas",
+            "cutoff": "2027-05-26",
+            "soldOut": false,
+            "miles": "12 mi",
+            "from": 3833,
+            "fromRoom": "Luxury Condo, 1 Bedroom, Oceanfront"
+          }
+        ],
+        "bookingUrl": "https://app.eventconnect.io/events/46988/hotels"
+      }
+    },
+    {
+      "name": "Hang Ten",
+      "dates": "August 1 - 6, 2027",
+      "start": "2027-08-01",
+      "end": "2027-08-06",
+      "ages": "11U, 12U, 13U, 14U",
+      "registerUrl": "https://ripkenmyrtlebeach.leagueapps.com/app/tournaments/5026297",
+      "hotelEventId": 46990,
+      "hotels": {
+        "nights": 5,
+        "count": 13,
+        "soldOut": 1,
+        "cheapest": 1054,
+        "median": 2020,
+        "firstCutoff": "2027-06-02",
+        "lastCutoff": "2027-07-11",
+        "hotels": [
+          {
+            "name": "Grande Cayman Resort",
+            "cutoff": "2027-06-02",
+            "soldOut": false,
+            "miles": "6.7 mi",
+            "from": 1054,
+            "fromRoom": "South Side Ocean View Room: 2 Queen beds, mini fridge, microwave, coffee maker"
+          },
+          {
+            "name": "Four Points by Sheraton Myrtle Beach",
+            "cutoff": "2027-07-02",
+            "soldOut": false,
+            "miles": "3.8 mi",
+            "from": 1304,
+            "fromRoom": "Traditional Room, 2 Queen Beds"
+          },
+          {
+            "name": "Caribbean Resort & Villas",
+            "cutoff": "2027-06-02",
+            "soldOut": false,
+            "miles": "3.1 mi",
+            "from": 1406,
+            "fromRoom": "Oceanfront Deluxe 1 Bedroom Double Suite-Remodeled (Housekeeping fees charged per day - $24.95 + tax)"
+          },
+          {
+            "name": "Ocean Reef Resort",
+            "cutoff": "2027-06-02",
+            "soldOut": false,
+            "miles": "6.8 mi",
+            "from": 1452,
+            "fromRoom": "Oceanfront Deluxe Queen Efficiency-(Remodeled)"
+          },
+          {
+            "name": "voco THE Shelby Myrtle Beach an IHG Hotel",
+            "cutoff": "2027-07-11",
+            "soldOut": false,
+            "miles": "2.8 mi",
+            "from": 1632,
+            "fromRoom": "Standard Room, 2 Queen Beds, Oceanfront"
+          },
+          {
+            "name": "DoubleTree Resort by Hilton Myrtle Beach",
+            "cutoff": "2027-07-02",
+            "soldOut": false,
+            "miles": "6.5 mi",
+            "from": 1753,
+            "fromRoom": "2 Queen Oceanview"
+          },
+          {
+            "name": "Grand Palms Resort",
+            "cutoff": "2027-07-11",
+            "soldOut": false,
+            "miles": "11 mi",
+            "from": 1756,
+            "fromRoom": "Studio"
+          },
+          {
+            "name": "Residence Inn by Marriott Myrtle Beach Oceanfront",
+            "cutoff": "2027-07-11",
+            "soldOut": false,
+            "miles": "5.8 mi",
+            "from": 1863,
+            "fromRoom": "Studio, 2 Queen Beds, Balcony, Oceanfront"
+          },
+          {
+            "name": "Homewood Suites by Hilton Myrtle Beach Oceanfront",
+            "cutoff": "2027-07-11",
+            "soldOut": false,
+            "miles": "3 mi",
+            "from": 1995,
+            "fromRoom": "Room, 2 Queen Beds, Non Smoking, Oceanfront"
+          },
+          {
+            "name": "Courtyard by Marriott Myrtle Beach Oceanfront",
+            "cutoff": "2027-07-02",
+            "soldOut": false,
+            "miles": "2.6 mi",
+            "from": 2020,
+            "fromRoom": "2 Queen Beds Oceanfront"
+          },
+          {
+            "name": "SpringHill Suites by Marriott Myrtle Beach Oceanfront",
+            "cutoff": "2027-07-02",
+            "soldOut": false,
+            "miles": "2.6 mi",
+            "from": 2089,
+            "fromRoom": "2 Queen Bed Studio Oceanfront Suite"
+          },
+          {
+            "name": "North Beach Resort & Villas",
+            "cutoff": "2027-06-02",
+            "soldOut": false,
+            "miles": "12 mi",
+            "from": 4825,
+            "fromRoom": "Luxury Condo, 1 Bedroom, Oceanfront"
+          },
+          {
+            "name": "The Breakers Resort",
+            "cutoff": "2027-06-02",
+            "soldOut": true,
+            "miles": "2.6 mi",
+            "from": null,
+            "fromRoom": null
+          }
+        ],
+        "bookingUrl": "https://app.eventconnect.io/events/46990/hotels"
+      }
+    },
+    {
+      "name": "Sunset",
+      "dates": "August 8 - 13, 2027",
+      "start": "2027-08-08",
+      "end": "2027-08-13",
+      "ages": "12U, 14U",
+      "registerUrl": "https://ripkenmyrtlebeach.leagueapps.com/app/tournaments/5026310",
+      "hotelEventId": 46991,
+      "hotels": {
+        "nights": 5,
+        "count": 12,
+        "soldOut": 0,
+        "cheapest": 1275,
+        "median": 1852,
+        "firstCutoff": "2027-06-09",
+        "lastCutoff": "2027-07-18",
+        "hotels": [
+          {
+            "name": "Four Points by Sheraton Myrtle Beach",
+            "cutoff": "2027-07-09",
+            "soldOut": false,
+            "miles": "3.8 mi",
+            "from": 1275,
+            "fromRoom": "Traditional Room, 2 Queen Beds"
+          },
+          {
+            "name": "Grande Cayman Resort",
+            "cutoff": "2027-06-09",
+            "soldOut": false,
+            "miles": "6.7 mi",
+            "from": 1521,
+            "fromRoom": "South Side Ocean View Room: 2 Queen beds, mini fridge, microwave, coffee maker"
+          },
+          {
+            "name": "voco THE Shelby Myrtle Beach an IHG Hotel",
+            "cutoff": "2027-07-18",
+            "soldOut": false,
+            "miles": "2.8 mi",
+            "from": 1604,
+            "fromRoom": "Standard Room, 2 Queen Beds, Oceanfront"
+          },
+          {
+            "name": "Residence Inn by Marriott Myrtle Beach Oceanfront",
+            "cutoff": "2027-07-18",
+            "soldOut": false,
+            "miles": "5.8 mi",
+            "from": 1694,
+            "fromRoom": "Studio, 2 Queen Beds, Balcony, Oceanfront"
+          },
+          {
+            "name": "Homewood Suites by Hilton Myrtle Beach Oceanfront",
+            "cutoff": "2027-07-18",
+            "soldOut": false,
+            "miles": "3 mi",
+            "from": 1712,
+            "fromRoom": "Room, 2 Queen Beds, Non Smoking, Oceanfront"
+          },
+          {
+            "name": "DoubleTree Resort by Hilton Myrtle Beach",
+            "cutoff": "2027-07-09",
+            "soldOut": false,
+            "miles": "6.5 mi",
+            "from": 1753,
+            "fromRoom": "2 Queen Oceanview"
+          },
+          {
+            "name": "The Breakers Resort",
+            "cutoff": "2027-06-09",
+            "soldOut": false,
+            "miles": "2.6 mi",
+            "from": 1798,
+            "fromRoom": "Paradise Oceanfront Deluxe 1-Bedroom Suite, 2 Queen Beds + Sofa Bed + Murphy Bed, Kitchen"
+          },
+          {
+            "name": "SpringHill Suites by Marriott Myrtle Beach Oceanfront",
+            "cutoff": "2027-07-09",
+            "soldOut": false,
+            "miles": "2.6 mi",
+            "from": 1807,
+            "fromRoom": "2 Queen Bed Studio Oceanfront Suite"
+          },
+          {
+            "name": "Courtyard by Marriott Myrtle Beach Oceanfront",
+            "cutoff": "2027-07-09",
+            "soldOut": false,
+            "miles": "2.6 mi",
+            "from": 1850,
+            "fromRoom": "2 Queen Beds Oceanfront"
+          },
+          {
+            "name": "Ocean Reef Resort",
+            "cutoff": "2027-06-09",
+            "soldOut": false,
+            "miles": "6.8 mi",
+            "from": 1855,
+            "fromRoom": "Oceanfront Deluxe Queen Efficiency-(Remodeled)"
+          },
+          {
+            "name": "Caribbean Resort & Villas",
+            "cutoff": "2027-06-09",
+            "soldOut": false,
+            "miles": "3.1 mi",
+            "from": 2274,
+            "fromRoom": "Oceanfront Deluxe 1 Bedroom Double Suite-Remodeled (Housekeeping fees charged per day - $24.95 + tax)"
+          },
+          {
+            "name": "North Beach Resort & Villas",
+            "cutoff": "2027-06-09",
+            "soldOut": false,
+            "miles": "12 mi",
+            "from": 4814,
+            "fromRoom": "Luxury Condo, 1 Bedroom, Oceanfront"
+          }
+        ],
+        "bookingUrl": "https://app.eventconnect.io/events/46991/hotels"
+      }
+    }
+  ]
+}

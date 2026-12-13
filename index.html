@@ -8,7 +8,7 @@
   <link rel="icon" type="image/png" href="img/tornado.png">
   <link rel="apple-touch-icon" href="img/icon-180.png">
   <link rel="preload" as="image" href="media/banner.jpg?v=3">
-  <link rel="stylesheet" href="css/style.css?v=20261207a">
+  <link rel="stylesheet" href="css/style.css?v=20261213h">
 </head>
 <body>
   <div class="page-bg" id="page-bg" aria-hidden="true"><div class="banner-media" id="banner-media"></div></div>
@@ -95,6 +95,132 @@
     <div id="warnings" class="warnings" hidden></div>
 
     <section class="pay" id="pay" aria-labelledby="pay-title"></section>
+
+    <!-- The Ripken Experience, Myrtle Beach (added 2026-12-12, reworked
+         2026-12-13 to list every 12U week as an option). The price, deposit,
+         weeks and hotel numbers come from data/ripken.json, which
+         tools/check_ripken.py refreshes every day from Ripken's own pages and
+         EventConnect (.github/workflows/check-ripken.yml). The hand-typed text
+         is watched too: if Ripken rewords it, Jason gets an email. The team
+         house details (Together Resorts / VRBO) are NOT checked automatically. -->
+    <!-- Tournament options: one collapsible block per tournament the team is
+         considering. To add another, copy the <details class="option"> block. -->
+    <section class="prep options" aria-labelledby="options-title">
+      <div class="prep-head"><h2 id="options-title">Tournament Options</h2></div>
+      <p class="prep-note">Tournaments the team is looking at for summer 2027. Nothing is picked or booked yet.</p>
+
+    <details class="option trip" id="trip" open>
+      <summary class="option-head"><h3 id="trip-title">Ripken Experience</h3><span class="option-sub">Myrtle Beach, SC · week-long, Jun – Aug</span></summary>
+      <p class="prep-note">A <strong>Week-Long Experience</strong> at <a href="https://ripkenbaseball.com/week-long-experiences/myrtle-beach/" target="_blank" rel="noopener">The Ripken Experience Myrtle Beach</a>, South Carolina. Ripken runs <strong data-r="week-count">9</strong> of them this summer that include 12U, each Sunday to Friday, and any of them could work.</p>
+
+      <div class="trip-facts">
+        <div class="trip-fact"><span class="trip-fact-label">Weeks to choose from</span><strong data-r="week-count-2">9</strong><span data-r="week-span">Jun 13 – Aug 13, 2027</span></div>
+        <div class="trip-fact"><span class="trip-fact-label">Cost per player (12U)</span><strong data-r="price">$600</strong><span data-r="price-note">Until Jan 31, then probably $625–650</span></div>
+        <div class="trip-fact"><span class="trip-fact-label">Team deposit to register</span><strong data-r="deposit">$1,000</strong><span>Paid once by the team</span></div>
+        <div class="trip-fact"><span class="trip-fact-label">Where to stay, 5 nights</span><strong data-r="hotel-from">From $1,054</strong><span>A family hotel room, or a team house (below)</span></div>
+      </div>
+
+      <h3 class="road-title">The weeks <span class="trip-title-hint">· tap one for details</span></h3>
+      <div class="trip-chips" id="trip-weeks" role="group" aria-label="Weeks"></div>
+      <div class="trip-week-detail" id="trip-week-detail" aria-live="polite"></div>
+      <p class="trip-small">Prices under each week are the cheapest hotel room in Ripken’s list for those 5 nights, with taxes and fees. ★ marks the lowest.</p>
+
+      <div class="trip-accs">
+      <details class="trip-acc">
+        <summary><span class="trip-acc-title">⏳ Is it worth rushing to beat Jan 31?</span><span class="trip-acc-hint">After Jan 31, probably $25–50 more per player</span></summary>
+        <div class="trip-acc-body">
+<ul>
+          <li><strong data-r="price-2">$600</strong> per player is Ripken’s price <span data-r="price-until">until Jan 31</span>. After that it goes up; Ripken doesn’t post the new price ahead of time.</li>
+          <li>Past years: last summer’s 12U price ended at <strong>$625</strong>, and the summer before at <strong>$600</strong>. Ripken has also extended a deadline before. So after Jan 31, expect about <strong>$625, maybe $650</strong>: <strong>$25–50 more per player</strong>, or roughly $275–550 for the whole team.</li>
+          <li>Beating the date means the team picks a week and pays the <strong data-r="deposit-2">$1,000</strong> deposit by then. Once it’s paid, Ripken only gives it back as credit, not cash.</li>
+          <li>So: worth it if the team is sure about Ripken and a week by the end of January. If not, waiting costs about $25–50 per player.</li>
+        </ul>
+        </div>
+      </details>
+      <details class="trip-acc">
+        <summary><span class="trip-acc-title">✅ What’s included, and what isn’t</span><span class="trip-acc-hint">6–9 games, gifts, no gate fees · stay, food and jerseys are extra</span></summary>
+        <div class="trip-acc-body">
+          <div class="trip-acc-cols">
+            <div><h4>Included</h4>
+<ul>
+            <li><strong>6 to 9 games</strong> during the week</li>
+            <li><strong>Opening Day and a Skills Competition</strong></li>
+            <li><strong>Player and coach gifts</strong></li>
+            <li>An <strong>MLB tournament ambassador</strong>, with a private Q&amp;A for coaches</li>
+            <li>An entertainment package</li>
+            <li><strong>No parking or gate fees</strong></li>
+            <li>No required hotel: families stay wherever they like</li>
+            <li>Personal coolers, drinks and food are allowed</li>
+          </ul></div>
+            <div><h4>Not included</h4>
+<ul>
+            <li><strong>A place to stay</strong>: there’s no team housing, and players stay with their families (a hotel room, a team house, or a family’s own place).</li>
+            <li><strong>Food</strong>: bring a cooler, or use the concession stands and food delivery to the fields.</li>
+            <li><strong>Getting there</strong>: about 700 miles, roughly an 11-hour drive from Wallkill, or fly into Myrtle Beach (MYR).</li>
+            <li><strong>Tournament jerseys</strong>: Ripken’s package doesn’t include uniforms (Branson’s came with custom jerseys and hats). The team could get its own jerseys made for the trip, and Ripken suggests matching shorts and team shirts or hats for the Opening Ceremony anyway.</li>
+            <li>Extras like team photos (<a href="https://www.glossyfinish.com/ripken-experience/" target="_blank" rel="noopener">Glossy Finish</a>) and event shirts.</li>
+          </ul></div>
+          </div>
+        </div>
+      </details>
+      <details class="trip-acc">
+        <summary><span class="trip-acc-title">🏨 Hotels and registering</span><span class="trip-acc-hint">$500 off for 50+ room nights · 13-person roster minimum</span></summary>
+        <div class="trip-acc-body">
+          <div class="trip-acc-cols">
+            <div><h4>Hotels</h4>
+<ul>
+            <li>Each week has its own list of partner hotels (the <strong>Hotels</strong> link in the table above).</li>
+            <li>If the team books <strong>50+ room nights</strong> through that list (and families turn in an accommodations form to the team coordinator), the team gets <strong>$500 off</strong> registration. Booking with the hotel directly doesn’t count.</li>
+            <li>Each hotel stops taking bookings about 2 months before its week (see the table).</li>
+            <li>Ripken’s travel concierge: <a href="tel:+18444214210,5">844-421-4210 ext. 5</a> · <a href="mailto:MBLodging@ripkenbaseball.com">MBLodging@ripkenbaseball.com</a></li>
+          </ul></div>
+            <div><h4>Registering the team</h4>
+<ul>
+            <li>The coach picks a week and registers with a <strong data-r="deposit-3">$1,000</strong> team deposit (the <strong>Register</strong> link in the table). The rest is due on a schedule that depends on when the team signs up.</li>
+            <li>The roster needs at least <strong data-r="roster">13 people</strong>, players and coaches together.</li>
+            <li>Questions: Ripken Baseball, <a href="tel:+14103067575">410-306-7575</a>.</li>
+          </ul></div>
+          </div>
+        </div>
+      </details>
+      <details class="trip-acc">
+        <summary><span class="trip-acc-title">⚾ The week and Myrtle Beach fun</span><span class="trip-acc-hint">Sunday Opening Day · Pelicans games, Myrtle Waves, the beach</span></summary>
+        <div class="trip-acc-body">
+          <div class="trip-acc-cols">
+            <div><h4>The week</h4>
+<ul>
+            <li><strong>Sunday is Opening Day</strong>. On last summer’s schedule: gates open around 7:45am, then team check-in and gifts, a coaches’ meeting and Q&amp;A, the Opening Ceremony at Griffith Field, then the skills competitions and team photos.</li>
+            <li>Ripken suggests matching shorts and team shirts or hats for the ceremony.</li>
+            <li>Games run through the week, ending Friday.</li>
+          </ul></div>
+            <div><h4>Myrtle Beach fun</h4>
+<ul>
+            <li>It’s a beach week: most of the partner hotels are oceanfront.</li>
+            <li>Ripken points families to <strong>Myrtle Beach Pelicans</strong> minor league games and <strong>Myrtle Waves</strong> water park (<a href="https://ripkenbaseball.com/locations/myrtle-beach/entertainment/" target="_blank" rel="noopener">more ideas</a>).</li>
+            <li>Team dinners: Ripken has a <a href="https://ripkenbaseball.com/locations/myrtle-beach/dining/" target="_blank" rel="noopener">dining guide</a> with team reservations.</li>
+          </ul></div>
+          </div>
+        </div>
+      </details>
+      <details class="trip-acc">
+        <summary><span class="trip-acc-title">🏠 Idea: one house for the whole team</span><span class="trip-acc-hint">20 bedrooms, sleeps 40, a 2-minute walk to the beach</span></summary>
+        <div class="trip-acc-body">
+<p>In Branson the boys and coaches would have stayed together in team suites with bunk beds, and that was a big part of the fun. Ripken has no team housing, but a few houses in Myrtle Beach are built for exactly this: one team, all its families, under one roof.</p>
+        <ul>
+          <li><strong>Example:</strong> <a href="https://www.vrbo.com/2357755" target="_blank" rel="noopener">“Private Myrtle Beach Resort” on VRBO</a> (#2357755), 302 21st Ave S. Built in 2023, <strong>20 bedrooms, each with its own bathroom</strong> (19 kings and 1 queen), sleeps 40. Big heated pool and hot tub, a movie theater, pool table, game room, elevator, laundry, parking for 9 cars. About a 2-minute walk to the beach and a short drive to the fields.</li>
+          <li><strong>It’s been done:</strong> a July 2025 review is from 30 families who rented it for a baseball tournament.</li>
+          <li><strong>Room for more:</strong> its twin next door, <a href="https://www.myrtlebeach-sc.com/vacation-rental-new2022-20-bd195ba-private-resort-myrtle-beach--myrtle-beach-sc-p387434.html" target="_blank" rel="noopener">“Main Event Home”</a> (Building B), also has 20 bedrooms and sleeps 40, if the team needs more room or wants the boys in one house.</li>
+          <li><strong>Cost:</strong> summer prices aren’t posted online. Off-season it lists from about $2,400 a night. At that rate, 5 nights is about $12,000, or roughly <strong>$1,000 per family</strong> if 12 families share it, close to a hotel room. Summer will likely cost more, so get a real quote for the week.</li>
+          <li><strong>To ask about:</strong> price for the week, minimum stay, deposit and cancellation rules, and the renter age (must be 25+). Both houses are run by <a href="https://www.togetherresorts.com/sports-team-rentals/" target="_blank" rel="noopener">Together Resorts</a>, which does sports teams and can add groceries or catering: <a href="tel:+18555852121">855-585-2121</a> · <a href="mailto:information@togetherresorts.com">information@togetherresorts.com</a>.</li>
+          <li><strong>Good to know:</strong> Ripken’s $500 team discount only counts rooms booked through its hotel list, so a house wouldn’t earn it.</li>
+          <li><strong>Family places:</strong> some families have places in Myrtle Beach. If any could take another family or two, that’s another way to keep the team together.</li>
+        </ul>
+        </div>
+      </details>
+      </div>
+      <p class="prep-checked" id="trip-checked" hidden></p>
+    </details>
+    </section>
 
     <!-- ON HOLD (Branson, 2026-12-05): Know Before You Go, all Ballparks of
          America details. Remove this comment wrapper to bring it back.
@@ -242,10 +368,11 @@
     </div>
   </div>
 
-  <script src="js/config.js?v=20261207a"></script>
-  <script src="js/sample-data.js?v=20261207a"></script>
-  <script src="js/app.js?v=20261207a"></script>
-  <script src="js/banner.js?v=20261207a"></script>
-  <script src="js/prep.js?v=20261207a"></script>
+  <script src="js/config.js?v=20261213h"></script>
+  <script src="js/sample-data.js?v=20261213h"></script>
+  <script src="js/app.js?v=20261213h"></script>
+  <script src="js/banner.js?v=20261213h"></script>
+  <script src="js/prep.js?v=20261213h"></script>
+  <script src="js/trip.js?v=20261213h"></script>
 </body>
 </html>

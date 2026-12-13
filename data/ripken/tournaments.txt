@@ -1,0 +1,386 @@
+Myrtle Beach : Tournaments
+-->
+It seems you are using an older version of Internet Explorer. While this site may work decently well, a lot of functionality might not work as expected or as well if you were using a modern browser. We suggest using
+Google Chrome
+,
+Mozilla Firefox
+, or the latest version of
+Internet Explorer
+(at least version 9) available on your computer. To read more about what browsers we support,
+read this blog post
+.
+Hide this notice
+Tournament Registrations
+Check here often for news of upcoming tournaments.
+Choose a sport:
+-->
+All Sports
+Baseball
+-->
+Choose a Month:
+All Month
+January
+February
+March
+April
+May
+June
+July
+August
+September
+October
+November
+December
+Select days:
+Sun
+Mon
+Tue
+Wed
+Thu
+Fri
+Sat
+Choose a location:
+All Locations
+$1,200/Team
+$1,300/Team
+$1,350/Team
+$1,450/Team
+$1,550/Team
+$1,650/Team
+$1,700/Team
+$1,850/Team
+$1395/Team
+$1795/Team
+$600/Participant
+$625/Participant
+Area High School Field
+Calvary Christian School
+Carolina Forest Community Center
+Carolina Forest High School
+Conway Christian School
+Conway HS
+Crosley Field
+Duncan Field
+Ebbets Field
+Grand Park Athletic Complex
+Grand Park Field 1 (Styers Athletic Complex)
+Grand Park Field 10 (Styers Athletic Complex)
+Grand Park Field 11 (Styers Athletic Complex)
+Grand Park Field 2 (Styers Athletic Complex)
+Grand Park Field 3 (Styers Athletic Complex)
+Grand Park Field 4 (Styers Athletic Complex)
+Grand Park Field 5 (Styers Athletic Complex)
+Grand Park Field 6 (Styers Athletic Complex)
+Grand Park Field 7 (Styers Athletic Complex)
+Grand Park Field 8 (Styers Athletic Complex)
+Grand Park Field 9 (Styers Athletic Complex)
+Griffith Field
+Huntington Park
+International Drive Fields
+Loris High School
+Myrtle Beach HS
+Navin Field
+Ned Donkle - Field A
+Ned Donkle - Field B
+Ned Donkle - Field C
+Ned Donkle - Field D
+Ned Donkle - Field E
+Ned Donkle - Field G
+North Myrtle Beach Park & Sports Complex (FIELD 3)
+North Myrtle Beach Park & Sports Complex (FIELD 4)
+Pelicans Stadium
+Polo Grounds
+Ripken (Youth Field)
+Shibe Park
+Socastee HS
+St. James HS
+The Ripken Experience Myrtle Beach
+USC Sumter
+Westside Grounds
+Event Type:
+All Event Type
+Week-Long
+3-Game
+4-Game
+Collegiate League
+Spring Training
+Registrations
+Live
+Completed
+Free Agents
+2026 Credits/Offline Refunds/Transfers
+Baseball
+Month:
+December
+Starts:
+2026-01-01 00:00:00.0
+Ends:
+2026-12-31 00:00:00.0
+View Details
+2027 WL Credits/Transfers
+Baseball
+Month:
+December
+Starts:
+2026-09-30 00:00:00.0
+Ends:
+2027-12-31 00:00:00.0
+View Details
+2027 President's Day Classic
+Baseball
+Month:
+February
+Starts:
+2027-02-13 00:00:00.0
+Ends:
+2027-02-15 00:00:00.0
+Location:
+The Ripken Experience Myrtle Beach
+Sponsor:
+02/13/2027 - 02/15/2027
+View Details
+Mon
+Tue
+Wed
+Thu
+Fri
+Sat
+Sun
+2027 Ripken Nationals Myrtle Beach
+Baseball
+Month:
+April
+Starts:
+2027-04-10 00:00:00.0
+Ends:
+2027-04-11 00:00:00.0
+Location:
+The Ripken Experience Myrtle Beach
+Sponsor:
+04/10/2027 - 04/11/2027
+View Details
+Mon
+Tue
+Wed
+Thu
+Fri
+Sat
+Sun
+2027 Leadoff Tournament
+Baseball
+Month:
+April
+Starts:
+2027-04-24 00:00:00.0
+Ends:
+2027-04-25 00:00:00.0
+Location:
+The Ripken Experience Myrtle Beach
+Sponsor:
+04/24/2027 - 04/25/2027
+View Details
+Mon
+Tue
+Wed
+Thu
+Fri
+Sat
+Sun
+2027 Grand Slam Tournament
+Baseball
+Month:
+May
+Starts:
+2027-05-01 00:00:00.0
+Ends:
+2027-05-02 00:00:00.0
+Location:
+$1395/Team
+Sponsor:
+05/01/2027 - 05/02/2027
+View Details
+Mon
+Tue
+Wed
+Thu
+Fri
+Sat
+Sun
+2027 Myrtle Madness Tournament
+Baseball
+Month:
+May
+Starts:
+2027-05-22 00:00:00.0
+Ends:
+2027-05-23 00:00:00.0
+Location:
+$1395/Team
+Sponsor:
+05/22/2027 - 05/23/2027
+View Details
+Mon
+Tue
+Wed
+Thu
+Fri
+Sat
+Sun
+2027 Memorial Day Classic
+Baseball
+Month:
+May
+Starts:
+2027-05-29 00:00:00.0
+Ends:
+2027-05-31 00:00:00.0
+Location:
+$1,850/Team
+Sponsor:
+05/29/2027 - 05/31/2027
+View Details
+Mon
+Tue
+Wed
+Thu
+Fri
+Sat
+Sun
+2027 Summer Slam Week-Long Experience
+Baseball
+Month:
+June
+Starts:
+2027-06-13 00:00:00.0
+Ends:
+2027-06-18 00:00:00.0
+Location:
+The Ripken Experience Myrtle Beach
+Sponsor:
+6/13/2027-6/18/2027
+View Details
+2027 Beach Blast Week-Long Experience
+Baseball
+Month:
+June
+Starts:
+2027-06-20 00:00:00.0
+Ends:
+2027-06-25 00:00:00.0
+Location:
+The Ripken Experience Myrtle Beach
+Sponsor:
+6/20/2027-6/25/2027
+View Details
+2027 Tidal Wave Week-Long Experience
+Baseball
+Month:
+June
+Starts:
+2027-06-27 00:00:00.0
+Ends:
+2027-07-02 00:00:00.0
+Location:
+The Ripken Experience Myrtle Beach
+Sponsor:
+6/27/2027-7/2/2027
+View Details
+2027 Surf's Up Week-Long Experience
+Baseball
+Month:
+July
+Starts:
+2027-07-04 00:00:00.0
+Ends:
+2027-07-09 00:00:00.0
+Location:
+The Ripken Experience Myrtle Beach
+Sponsor:
+07/04/2027-07/09/2027
+View Details
+2027 Big Kahuna Week-Long Experience
+Baseball
+Month:
+July
+Starts:
+2027-07-11 00:00:00.0
+Ends:
+2027-07-16 00:00:00.0
+Location:
+The Ripken Experience Myrtle Beach
+Sponsor:
+07/11/2027-07/16/2027
+View Details
+2027 Ocean Breeze Week-Long Experience
+Baseball
+Month:
+July
+Starts:
+2027-07-18 00:00:00.0
+Ends:
+2027-07-23 00:00:00.0
+Location:
+The Ripken Experience Myrtle Beach
+Sponsor:
+07/16/2027-07/23/2027
+View Details
+2027 Wave Rider Week-Long Experience
+Baseball
+Month:
+July
+Starts:
+2027-07-25 00:00:00.0
+Ends:
+2027-07-30 00:00:00.0
+Location:
+The Ripken Experience Myrtle Beach
+Sponsor:
+07/25/2027-07/30/2027
+View Details
+2027 Hang Ten Week-Long Experience
+Baseball
+Month:
+August
+Starts:
+2027-08-01 00:00:00.0
+Ends:
+2027-08-06 00:00:00.0
+Location:
+The Ripken Experience Myrtle Beach
+Sponsor:
+08/01/2027-08/06/2027
+View Details
+2027 Sunset Week-Long Experience
+Baseball
+Month:
+August
+Starts:
+2027-08-08 00:00:00.0
+Ends:
+2027-08-13 00:00:00.0
+Location:
+The Ripken Experience Myrtle Beach
+Sponsor:
+08/08/2027-08/13/2027
+View Details
+Select an Option:
+Nothing is open for registration here
+Registration may be closed, full, or by invitation only. Contact Myrtle Beach if you expected to register.
+Free Agent
+$0.00
++$0.00 processing fee
+Small Group Member
+$0.00
++$0.00 processing fee
+Team Captain
+$0.00
+per player
++$0.00 processing fee per player
+Team Player
+$0.00
++$0.00 processing fee per player
+Send Your Feedback
+Please
+log in
+to send feedback to your league organizer.
+-->
