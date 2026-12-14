@@ -8,8 +8,8 @@
     "rosterMinimum": 13,
     "price12UExpiresISO": "2027-01-31"
   },
-  "lastChecked": "2026-12-13",
-  "lastChanged": "2026-12-13",
+  "lastChecked": "2026-12-14",
+  "lastChanged": "2026-12-14",
   "weeks": [
     {
       "name": "Summer Slam",
@@ -147,9 +147,9 @@
       "hotels": {
         "nights": 5,
         "count": 13,
-        "soldOut": 1,
+        "soldOut": 0,
         "cheapest": 1185,
-        "median": 2076,
+        "median": 2028,
         "firstCutoff": "2027-04-21",
         "lastCutoff": "2027-05-30",
         "hotels": [
@@ -176,6 +176,14 @@
             "miles": "2.6 mi",
             "from": 1455,
             "fromRoom": "2 Queen Beds Oceanfront"
+          },
+          {
+            "name": "SpringHill Suites by Marriott Myrtle Beach Oceanfront",
+            "cutoff": "2027-05-21",
+            "soldOut": false,
+            "miles": "2.6 mi",
+            "from": 1468,
+            "fromRoom": "2 Queen Bed Studio Oceanfront Suite"
           },
           {
             "name": "Ocean Reef Resort",
@@ -248,14 +256,6 @@
             "miles": "12 mi",
             "from": 3213,
             "fromRoom": "Luxury Condo, 1 Bedroom, Oceanfront"
-          },
-          {
-            "name": "SpringHill Suites by Marriott Myrtle Beach Oceanfront",
-            "cutoff": "2027-05-21",
-            "soldOut": true,
-            "miles": "2.6 mi",
-            "from": null,
-            "fromRoom": null
           }
         ],
         "bookingUrl": "https://app.eventconnect.io/events/46982/hotels"
@@ -833,9 +833,9 @@
       "hotels": {
         "nights": 5,
         "count": 13,
-        "soldOut": 1,
+        "soldOut": 0,
         "cheapest": 1054,
-        "median": 2020,
+        "median": 2052,
         "firstCutoff": "2027-06-02",
         "lastCutoff": "2027-07-11",
         "hotels": [
@@ -920,6 +920,14 @@
             "fromRoom": "2 Queen Beds Oceanfront"
           },
           {
+            "name": "The Breakers Resort",
+            "cutoff": "2027-06-02",
+            "soldOut": false,
+            "miles": "2.6 mi",
+            "from": 2085,
+            "fromRoom": "Paradise Oceanfront Deluxe 1-Bedroom Suite, 2 Queen Beds + Sofa Bed + Murphy Bed, Kitchen"
+          },
+          {
             "name": "SpringHill Suites by Marriott Myrtle Beach Oceanfront",
             "cutoff": "2027-07-02",
             "soldOut": false,
@@ -934,14 +942,6 @@
             "miles": "12 mi",
             "from": 4825,
             "fromRoom": "Luxury Condo, 1 Bedroom, Oceanfront"
-          },
-          {
-            "name": "The Breakers Resort",
-            "cutoff": "2027-06-02",
-            "soldOut": true,
-            "miles": "2.6 mi",
-            "from": null,
-            "fromRoom": null
           }
         ],
         "bookingUrl": "https://app.eventconnect.io/events/46990/hotels"
