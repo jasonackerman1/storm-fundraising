@@ -8,8 +8,8 @@
     "rosterMinimum": 13,
     "price12UExpiresISO": "2027-01-31"
   },
-  "lastChecked": "2026-12-14",
-  "lastChanged": "2026-12-14",
+  "lastChecked": "2026-12-15",
+  "lastChanged": "2026-12-15",
   "weeks": [
     {
       "name": "Summer Slam",
@@ -22,9 +22,9 @@
       "hotels": {
         "nights": 5,
         "count": 13,
-        "soldOut": 1,
+        "soldOut": 2,
         "cheapest": 1275,
-        "median": 1982,
+        "median": 1989,
         "firstCutoff": "2027-04-14",
         "lastCutoff": "2027-05-23",
         "hotels": [
@@ -51,14 +51,6 @@
             "miles": "2.6 mi",
             "from": 1505,
             "fromRoom": "Standard Room, 2 Queen Beds, Oceanfront"
-          },
-          {
-            "name": "Courtyard by Marriott Myrtle Beach Oceanfront",
-            "cutoff": "2027-05-14",
-            "soldOut": false,
-            "miles": "2.6 mi",
-            "from": 1596,
-            "fromRoom": "2 Queen Beds Oceanfront"
           },
           {
             "name": "Ocean Reef Resort",
@@ -123,6 +115,14 @@
             "miles": "12 mi",
             "from": 2567,
             "fromRoom": "Luxury Condo, 1 Bedroom, Oceanfront"
+          },
+          {
+            "name": "Courtyard by Marriott Myrtle Beach Oceanfront",
+            "cutoff": "2027-05-14",
+            "soldOut": true,
+            "miles": "2.6 mi",
+            "from": null,
+            "fromRoom": null
           },
           {
             "name": "Homewood Suites by Hilton Myrtle Beach Oceanfront",
