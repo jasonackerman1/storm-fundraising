@@ -8,7 +8,7 @@
     "rosterMinimum": 13,
     "price12UExpiresISO": "2027-01-31"
   },
-  "lastChecked": "2026-12-17",
+  "lastChecked": "2026-12-18",
   "lastChanged": "2026-12-15",
   "weeks": [
     {
@@ -739,12 +739,28 @@
             "fromRoom": "Standard Queen/Queen Guestrooms"
           },
           {
+            "name": "Grande Cayman Resort",
+            "cutoff": "2027-05-26",
+            "soldOut": false,
+            "miles": "6.7 mi",
+            "from": 1651,
+            "fromRoom": "South Side Ocean View Room: 2 Queen beds, mini fridge, microwave, coffee maker"
+          },
+          {
             "name": "Caribbean Resort & Villas",
             "cutoff": "2027-05-26",
             "soldOut": false,
             "miles": "3.1 mi",
             "from": 1675,
             "fromRoom": "Oceanfront Deluxe 1 Bedroom Double Suite-Remodeled (Housekeeping fees charged per day - $24.95 + tax)"
+          },
+          {
+            "name": "Ocean Reef Resort",
+            "cutoff": "2027-05-26",
+            "soldOut": false,
+            "miles": "6.8 mi",
+            "from": 1704,
+            "fromRoom": "Oceanfront Deluxe Queen Efficiency-(Remodeled)"
           },
           {
             "name": "Grand Palms Resort",
@@ -755,28 +771,12 @@
             "fromRoom": "Studio"
           },
           {
-            "name": "Grande Cayman Resort",
-            "cutoff": "2027-05-26",
-            "soldOut": false,
-            "miles": "6.7 mi",
-            "from": 1877,
-            "fromRoom": "South Side Ocean View Room: 2 Queen beds, mini fridge, microwave, coffee maker"
-          },
-          {
             "name": "Residence Inn by Marriott Myrtle Beach Oceanfront",
             "cutoff": "2027-07-04",
             "soldOut": false,
             "miles": "5.8 mi",
             "from": 1976,
             "fromRoom": "Studio, 2 Queen Beds, Balcony, Oceanfront"
-          },
-          {
-            "name": "Ocean Reef Resort",
-            "cutoff": "2027-05-26",
-            "soldOut": false,
-            "miles": "6.8 mi",
-            "from": 2006,
-            "fromRoom": "Oceanfront Deluxe Queen Efficiency-(Remodeled)"
           },
           {
             "name": "Homewood Suites by Hilton Myrtle Beach Oceanfront",
