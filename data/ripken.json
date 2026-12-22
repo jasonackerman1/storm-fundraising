@@ -8,8 +8,8 @@
     "rosterMinimum": 13,
     "price12UExpiresISO": "2027-01-31"
   },
-  "lastChecked": "2026-12-21",
-  "lastChanged": "2026-12-19",
+  "lastChecked": "2026-12-22",
+  "lastChanged": "2026-12-22",
   "weeks": [
     {
       "name": "Summer Slam",
@@ -22,9 +22,9 @@
       "hotels": {
         "nights": 5,
         "count": 13,
-        "soldOut": 2,
+        "soldOut": 3,
         "cheapest": 1275,
-        "median": 1989,
+        "median": 1976,
         "firstCutoff": "2027-04-14",
         "lastCutoff": "2027-05-23",
         "hotels": [
@@ -77,14 +77,6 @@
             "fromRoom": "Studio"
           },
           {
-            "name": "Caribbean Resort & Villas",
-            "cutoff": "2027-04-14",
-            "soldOut": false,
-            "miles": "3.1 mi",
-            "from": 1854,
-            "fromRoom": "Oceanfront Deluxe 1 Bedroom Double Suite-Remodeled (Housekeeping fees charged per day - $24.95 + tax)"
-          },
-          {
             "name": "Residence Inn by Marriott Myrtle Beach Oceanfront",
             "cutoff": "2027-05-23",
             "soldOut": false,
@@ -115,6 +107,14 @@
             "miles": "12 mi",
             "from": 2567,
             "fromRoom": "Luxury Condo, 1 Bedroom, Oceanfront"
+          },
+          {
+            "name": "Caribbean Resort & Villas",
+            "cutoff": "2027-04-14",
+            "soldOut": true,
+            "miles": "3.1 mi",
+            "from": null,
+            "fromRoom": null
           },
           {
             "name": "Courtyard by Marriott Myrtle Beach Oceanfront",
